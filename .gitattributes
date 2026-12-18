@@ -1,5 +1,6 @@
-# Match CI: Go and shell files are LF on every platform so gofmt,
-# golangci-lint, and bash behave identically local and remote.
-* text=auto
-*.go text eol=lf
-*.sh text eol=lf
+* text=auto eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
