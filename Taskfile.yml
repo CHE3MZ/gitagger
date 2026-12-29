@@ -31,10 +31,6 @@ tasks:
     desc: Cross-compile for all platforms.
     cmds:
       - sh scripts/build.sh
-  ci:
-    desc: Run all jobs in .ci/jobs
-    cmds:
-      - sh .ci/utility/run-jobs.sh
   demo:
     cmds:
       - cmd: termframe --syntax-theme github-dark -o assets/demo-help.svg gitagger help
